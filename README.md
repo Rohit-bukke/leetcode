@@ -22,6 +22,7 @@
 ## Array
 |  |
 | ------- |
+| [0040-combination-sum-ii](https://github.com/Rohit-bukke/leetcode/tree/master/0040-combination-sum-ii) |
 | [0053-maximum-subarray](https://github.com/Rohit-bukke/leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/Rohit-bukke/leetcode/tree/master/0054-spiral-matrix) |
 | [0268-missing-number](https://github.com/Rohit-bukke/leetcode/tree/main/0268-missing-number/) | Easy |
@@ -315,4 +316,8 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Rohit-bukke/leetcode/tree/master/2301-match-substring-after-replacement) |
+## Backtracking
+|  |
+| ------- |
+| [0040-combination-sum-ii](https://github.com/Rohit-bukke/leetcode/tree/master/0040-combination-sum-ii) |
 <!---LeetCode Topics End-->
