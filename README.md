@@ -36,6 +36,7 @@
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Rohit-bukke/leetcode/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Rohit-bukke/leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/Rohit-bukke/leetcode/tree/master/1882-process-tasks-using-servers) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Rohit-bukke/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Rohit-bukke/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2301-match-substring-after-replacement](https://github.com/Rohit-bukke/leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Rohit-bukke/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -138,6 +139,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Rohit-bukke/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Rohit-bukke/leetcode/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/Rohit-bukke/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
@@ -145,6 +147,7 @@
 | ------- |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Rohit-bukke/leetcode/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Rohit-bukke/leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Rohit-bukke/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Rohit-bukke/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2301-match-substring-after-replacement](https://github.com/Rohit-bukke/leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/Rohit-bukke/leetcode/tree/master/2409-count-days-spent-together) |
