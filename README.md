@@ -38,6 +38,7 @@
 | [1882-process-tasks-using-servers](https://github.com/Rohit-bukke/leetcode/tree/master/1882-process-tasks-using-servers) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Rohit-bukke/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Rohit-bukke/leetcode/tree/master/1992-find-all-groups-of-farmland) |
+| [2241-design-an-atm-machine](https://github.com/Rohit-bukke/leetcode/tree/master/2241-design-an-atm-machine) |
 | [2301-match-substring-after-replacement](https://github.com/Rohit-bukke/leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Rohit-bukke/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Rohit-bukke/leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -162,6 +163,7 @@
 ## Greedy
 |  |
 | ------- |
+| [2241-design-an-atm-machine](https://github.com/Rohit-bukke/leetcode/tree/master/2241-design-an-atm-machine) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Rohit-bukke/leetcode/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Rohit-bukke/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Rohit-bukke/leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -282,6 +284,7 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Rohit-bukke/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [2241-design-an-atm-machine](https://github.com/Rohit-bukke/leetcode/tree/master/2241-design-an-atm-machine) |
 ## Data Stream
 |  |
 | ------- |
